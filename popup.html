@@ -1,0 +1,41 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>Focus Guard</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="card">
+      <h1>Focus Guard</h1>
+      <p class="muted">Start study mode on the tab you want to keep. While it is on, every other website is blocked unless you type your phrase.</p>
+
+      <label>
+        Unlock phrase
+        <input id="phrase" type="text" placeholder="I choose to focus">
+      </label>
+
+      <label>
+        Unlock background
+        <select id="unlockBackground">
+          <option value="dawn">Dawn</option>
+          <option value="mountain">Mountain</option>
+          <option value="ocean">Ocean</option>
+        </select>
+      </label>
+
+      <div class="allowed-site-box">
+        <strong>Allowed site</strong>
+        <p id="allowedSite" class="muted small">The current tab's site will become the only allowed site.</p>
+      </div>
+
+      <div class="row">
+        <button id="start">Start study mode</button>
+        <button id="stop" class="secondary">Stop</button>
+      </div>
+
+      <p id="status" class="status"></p>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>

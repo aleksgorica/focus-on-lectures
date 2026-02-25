@@ -1,0 +1,26 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>Unlock Focus Guard</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body class="unlock-page">
+    <main class="card unlock">
+      <h1>Stay on task</h1>
+      <p class="muted">Type your exact unlock phrase if you really want to open that blocked tab.</p>
+
+      <label>
+        Unlock phrase
+        <input id="unlockPhrase" type="text" autocomplete="off" autofocus>
+      </label>
+
+      <div class="row">
+        <button id="unlockBtn">Unlock tab</button>
+      </div>
+
+      <p id="unlockStatus" class="status"></p>
+    </main>
+    <script src="unlock.js"></script>
+  </body>
+</html>

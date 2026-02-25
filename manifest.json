@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Focus Guard",
+  "version": "1.0.0",
+  "description": "Blocks distracting tab switches during study mode unless you type a custom unlock phrase.",
+  "permissions": [
+    "storage",
+    "tabs"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Focus Guard",
+    "default_popup": "popup.html"
+  }
+}
